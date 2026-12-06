@@ -68,7 +68,7 @@
     "@travi/any": "3.3.0",
     "@vitest/coverage-v8": "5.1.2",
     "cross-env": "10.1.0",
-    "cz-conventional-changelog": "3.3.0",
+    "cz-conventional-changelog": "4.0.0",
     "gherkin-lint": "4.2.4",
     "husky": "9.1.7",
     "lockfile-lint": "5.1.1",
